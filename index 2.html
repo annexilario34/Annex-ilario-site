@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ANNEX ILARIO – Travaux de bâtiment et rénovation. Contactez-nous pour présenter votre projet et demander un devis.">
+  <meta name="theme-color" content="#090909">
+  <title>ANNEX ILARIO | Bâtiment & rénovation</title>
+  <style>
+    :root{--gold:#c9a45c;--gold2:#f0d99d;--bg:#090909;--panel:#121212;--muted:#b9b4aa;--white:#f7f4ed}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{border-bottom:1px solid #29251d;background:#090909}
+    nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:2px;font-size:1.12rem}.brand span{color:var(--gold)}
+    nav a:not(.brand){color:#ddd;margin-left:24px;font-size:.94rem}
+    .hero{padding:105px 0 90px;background:radial-gradient(ellipse at 75% 20%,#3a2d18 0%,#17130d 22%,#090909 62%)}
+    .eyebrow{color:var(--gold2);letter-spacing:3px;text-transform:uppercase;font-size:.78rem;font-weight:bold}
+    h1{font-size:clamp(2.6rem,7vw,5.4rem);line-height:1.03;letter-spacing:-2px;margin:18px 0}
+    h1 span{color:var(--gold)}
+    .lead{max-width:650px;color:#d0cbc1;font-size:1.15rem}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+    .btn{display:inline-block;padding:13px 22px;border-radius:4px;font-weight:bold;border:1px solid var(--gold);background:var(--gold);color:#111}
+    .btn.secondary{background:transparent;color:var(--gold2)}
+    section{padding:76px 0}
+    h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:0 0 14px}
+    .intro{color:var(--muted);max-width:700px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+    .card{background:var(--panel);border:1px solid #302a20;padding:26px;border-radius:8px}
+    .number{color:var(--gold);font-size:.8rem;letter-spacing:2px;font-weight:bold}
+    .card h3{margin:10px 0;font-size:1.2rem}.card p{color:var(--muted);margin:0}
+    .band{background:linear-gradient(110deg,#201a10,#111);border-top:1px solid #40331e;border-bottom:1px solid #40331e}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+    .contactbox{background:#121212;border:1px solid #40331e;padding:28px;border-radius:8px}
+    .contactbox p{margin:10px 0;color:#ddd;overflow-wrap:anywhere}
+    .gold{color:var(--gold2)}
+    footer{padding:26px 0;border-top:1px solid #29251d;color:#918b80;font-size:.88rem}
+    @media(max-width:720px){nav{padding:18px 0;align-items:flex-start;flex-direction:column}nav a:not(.brand){margin:0 18px 0 0}.hero{padding:76px 0}.grid,.contact{grid-template-columns:1fr}section{padding:58px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">ANNEX <span>ILARIO</span></a>
+      <div><a href="#services">Nos prestations</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Bâtiment • Rénovation</div>
+      <h1>Donnez vie à<br><span>vos projets.</span></h1>
+      <p class="lead">ANNEX ILARIO vous accompagne dans vos projets de bâtiment et de rénovation, avec une approche sérieuse, soignée et adaptée à vos besoins.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+33610595360">Appeler le 06 10 59 53 60</a>
+        <a class="btn secondary" href="#contact">Demander un devis</a>
+      </div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <div class="eyebrow">Notre activité</div>
+      <h2>Des travaux pensés pour votre projet.</h2>
+      <p class="intro">Vous avez un projet de rénovation ou des travaux à réaliser ? Contactez-nous pour échanger sur vos besoins et étudier votre demande.</p>
+      <div class="grid">
+        <article class="card"><div class="number">01</div><h3>Rénovation</h3><p>Travaux de rénovation et remise en état, selon la nature de votre chantier.</p></article>
+        <article class="card"><div class="number">02</div><h3>Travaux de bâtiment</h3><p>Accompagnement pour vos travaux et projets d'amélioration de l'habitat.</p></article>
+        <article class="card"><div class="number">03</div><h3>Étude de votre projet</h3><p>Présentez-nous votre besoin afin d'échanger sur les travaux et leur faisabilité.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="apropos">
+    <div class="wrap">
+      <div class="eyebrow">ANNEX ILARIO</div>
+      <h2>Un interlocuteur pour vos travaux.</h2>
+      <p class="intro">Basée à Juvignac, ANNEX ILARIO étudie les demandes de travaux dans le sud de la France. Chaque projet commence par un échange pour comprendre vos attentes et définir le besoin.</p>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <div class="eyebrow">Parlons de votre projet</div>
+        <h2>Contactez-nous.</h2>
+        <p class="intro">Pour toute demande d'information ou de devis, appelez-nous ou envoyez-nous un e-mail. Décrivez votre projet et votre secteur d'intervention.</p>
+      </div>
+      <div class="contactbox">
+        <p><strong class="gold">Téléphone</strong><br><a href="tel:+33610595360">06 10 59 53 60</a></p>
+        <p><strong class="gold">E-mail</strong><br><a href="mailto:annex.ilario4@icloud.com">annex.ilario4@icloud.com</a></p>
+        <p><strong class="gold">Secteur</strong><br>Juvignac et sud de la France</p>
+        <div class="actions"><a class="btn" href="mailto:annex.ilario4@icloud.com?subject=Demande%20de%20devis%20-%20ANNEX%20ILARIO">Écrire un e-mail</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> ANNEX ILARIO — Bâtiment & rénovation.</div></footer>
+</body>
+</html>
